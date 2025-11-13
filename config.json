@@ -1,0 +1,7 @@
+{
+  "package_name": "clap",
+  "repo": "https://raw.githubusercontent.com/clap-rs/clap/v4.4.6/Cargo.toml",
+  "version": "4.4.6",
+  "repo_mode": "remote",
+  "output": "clap.svg"
+}
